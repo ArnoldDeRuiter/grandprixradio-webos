@@ -46,7 +46,7 @@ limit, not a bug here.
 In Homebrew Channel, open **Add repository** and enter:
 
 ```
-https://raw.githubusercontent.com/ArnoldDeRuiter/grandprixradio-webos/master/repo.json
+https://github.com/ArnoldDeRuiter/grandprixradio-webos/releases/latest/download/repo.json
 ```
 
 Grand Prix Radio then appears in the app list and updates alongside
